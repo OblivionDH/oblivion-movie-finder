@@ -38,7 +38,7 @@ A web application powered by Python and Flask to search for movies using the TMD
 
 ## About
 
-ODH Movie Finder is a user-friendly web application that allows you to search for movies and retrieve information such as titles, release dates, posters, and more. It leverages the TMDb API to provide accurate and up-to-date movie data. Developed and maintained by [Oblivion](https://odh.ivan-vcard.xyz) as a showcase of our web development and API integration expertise.
+ODH Movie Finder is a user-friendly web application that allows you to search for movies and retrieve information such as titles, release dates, posters, and more. It leverages the TMDb API to provide accurate and up-to-date movie data. Developed and maintained by [Oblivion](https://obliviondh.com) as a showcase of our web development and API integration expertise.
 
 ## Disclaimer
 
@@ -155,11 +155,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Contact
 
-Oblivion: [https://odh.ivan-vcard.xyz](https://odh.ivan-vcard.xyz)
+Oblivion: [https://obliviondh.com](https://obliviondh.com)
 
 ---
 
-Developed with ❤️ by [@ivanbg_2004](https://github.com/ivanbg2004) and remastered by [Oblivion](https://odh.ivan-vcard.xyz) 6 years later.
+Developed with ❤️ by [@ivanbg_2004](https://github.com/ivanbg2004) and remastered by [Oblivion](https://obliviondh.com) 6 years later.
 Oblivion is a Linux-first company, but we reluctantly support other platforms.
 
 
