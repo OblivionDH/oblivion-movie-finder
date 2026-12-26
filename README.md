@@ -74,7 +74,7 @@ Follow these steps to set up and run the ODH Movie Finder on your local machine:
 1.  **Clone the Repository:**
 
     ```bash
-    git clone https://github.com/Oblivion/oblivion-movie-finder.git
+    git clone https://github.com/OblivionDH/oblivion-movie-finder.git
     cd oblivion-movie-finder
     ```
 
